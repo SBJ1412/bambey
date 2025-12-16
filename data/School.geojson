@@ -1,0 +1,12 @@
+{
+"type": "FeatureCollection",
+"name": "School",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "osm_id": "6335742175", "code": 2082, "fclass": "school", "name": "École Al Hazar" }, "geometry": { "type": "Point", "coordinates": [ -16.4583027, 14.696915 ] } },
+{ "type": "Feature", "properties": { "osm_id": "6335782675", "code": 2082, "fclass": "school", "name": "Baol Thiappi" }, "geometry": { "type": "Point", "coordinates": [ -16.4581364, 14.7006536 ] } },
+{ "type": "Feature", "properties": { "osm_id": "6335782676", "code": 2082, "fclass": "school", "name": "college GSM" }, "geometry": { "type": "Point", "coordinates": [ -16.4560095, 14.7015331 ] } },
+{ "type": "Feature", "properties": { "osm_id": "6335782677", "code": 2082, "fclass": "school", "name": "College Ablaye Gueye" }, "geometry": { "type": "Point", "coordinates": [ -16.4540514, 14.7004474 ] } },
+{ "type": "Feature", "properties": { "osm_id": "7064952880", "code": 2082, "fclass": "school", "name": null }, "geometry": { "type": "Point", "coordinates": [ -16.6110385, 14.8741709 ] } }
+]
+}
